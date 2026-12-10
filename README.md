@@ -1,20 +1,25 @@
-# Portfolio Design Template
+# Portfolio Design Experiment
 
-Template satu halaman bergaya editorial dengan bagian profil, proyek, dan kontak. Isi awal menggunakan placeholder.
+Template dari proyek **Portfolio Design Experiment** di galeri Depoizon. Halaman ini memakai desain aslinya, termasuk latar Canvas bernuansa neon, perjalanan yang muncul saat digulir, keahlian, dan kontak. Biodata di repositori ini memakai data contoh.
 
-![Halaman portfolio editorial dengan nama contoh, bagian proyek, dan kontak](docs/preview.webp)
+![Beranda template yang dijalankan di browser](docs/preview.webp)
 
-## Buka template
+[Lihat tampilan ponsel](docs/mobile.webp)
 
-Unduh atau clone repo ini, lalu buka `index.html` di browser. HTML dan CSS sudah ada di berkas itu. Perubahan terlihat setelah halaman dimuat ulang.
+## Menjalankan template
 
-## Isi portfolio Anda
+1. Klon repositori dengan `git clone https://github.com/depoizon/portfolio-design-template.git`.
+2. Masuk ke folder `portfolio-design-template`.
+3. Jalankan `python -m http.server 4181 --bind 127.0.0.1` dengan Python 3.
+4. Buka [http://127.0.0.1:4181](http://127.0.0.1:4181) dan gulir untuk melihat perjalanan dan keahlian. Kamu juga bisa membuka `index.html` langsung di browser.
 
-1. Ubah judul dokumen dan isi bagian `#profil` dengan nama dan biodata singkat.
-2. Gandakan `<article class="project">` di bagian `#proyek` untuk setiap karya. Isi judul, fungsi, dan hasilnya.
-3. Ganti placeholder visual dengan foto hasil proyek, misalnya `<img src="./images/demo.webp" alt="Tampilan halaman hasil pencarian">`. Tambahkan tautan website atau repositori jika tersedia.
-4. Isi bagian `#kontak` dengan kanal yang ingin ditampilkan. Cek tampilan dan setiap tautan di ponsel serta desktop.
+## Mengganti isi
 
-## Terbitkan dengan GitHub Pages
+- Cari `window.PORTFOLIO_CONFIG` di `index.html`. Ubah nama, peran, teks pembuka, perjalanan, dan keahlian di sana.
+- Isi GitHub, LinkedIn, dan TikTok dengan URL HTTPS milikmu. Untuk email, isi alamat saja. Untuk WhatsApp, gunakan angka dengan kode negara. Tautan kosong disembunyikan.
+- Judul tab dan deskripsi hasil pencarian ada di bagian `<head>`.
+- Browser memakai font cadangan bila Google Fonts gagal dimuat. Suara bisa dikontrol dari tombol di halaman.
 
-Buka **Settings → Pages**, pilih **Deploy from a branch**, lalu pilih branch `main` dan folder `/(root)`. Setelah alamat demo tersedia, buka dari ponsel dan periksa apakah gambar yang memakai jalur relatif sudah termuat.
+## Publikasi
+
+Unggah `index.html` ke hosting statis. Untuk GitHub Pages, buka **Settings → Pages**, pilih **Deploy from a branch**, lalu pilih branch utama dan folder **/(root)**.
